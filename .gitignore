@@ -1,1 +1,16 @@
-*.env
+# Python
+__pycache__/
+*.pyc
+
+# 환경
+.env
+
+# 데이터
+chroma_db/
+*.csv
+*.zip
+
+# 임시 파일
+temp.py
+ttemp.py
+trial_*.py
